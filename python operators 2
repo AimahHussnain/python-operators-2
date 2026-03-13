@@ -1,0 +1,8 @@
+# Taking total amount as inut rom user
+Amount =int(input("Pleas Enter amount of withdraw:"))
+
+ # Calculating the number of notes of diffrent denominations
+note1 = Amount//100
+note2 = (Amount%100)//50
+print (note1)
+print (note2)
